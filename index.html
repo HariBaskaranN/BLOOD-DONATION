@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project-2</title>
+    <!-- Logo Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- CSS Link -->
+    <link rel="stylesheet" type="text/css" href="./index.css"/>
+</head>
+<body>
+<!-- overall -->
+
+ <div class="overall">
+
+        <!-- NavBar -->
+
+         <header>
+            <nav class="navbar">
+                <a href="#home" class="First">
+                    <b>
+                        <i class="fa-solid fa-hand-holding-droplet"></i> RED LIFE
+                    </b>
+                    <span>..</span>
+                </a>
+                <!-- Nav Link -->
+                    <ul class="nav-links"> 
+                        <a href="#HOME">HOME</a>
+                         <a href="#Donate-container">DONATE</a>
+                         <a href="#Blood-Banks">BLOOD-BANKS</a> 
+                        <a href="#ABOUT">ABOUT</a>
+                         <li><a href="#Login">LOGIN</a></li> 
+                    </ul>
+            </nav>
+         </header>
+
+         <!-- Home -->
+
+         <section class="Home" id="HOME">
+            <div class="Home-content">
+                <div>
+                <p class="subtitle"><b>Donate Blood</b></p>
+
+                <h2>Be a life saver</h2>
+
+                <p class="description">
+                    A single donation can save up to 3 lives..join our community of heroes a make a difference today
+                </p>
+
+                <div class="Home-buttons">
+                    <a href="file:///C:/Users/harin/OneDrive/Desktop/Hari%20code99/PROJECT/PROJECT2/index.html#Blood-Banks" class="btn">Became a Donar</a>
+                    <a href="file:///C:/Users/harin/OneDrive/Desktop/Hari%20code99/PROJECT/PROJECT2/index.html#Blood-Banks" class="btn">Find Blood</a>
+                </div>
+                </div>
+
+               <div class="sidebox">
+                     <form class="form" id="bonar-form">
+                    <div class="sidebox-content">  
+                    <h1>Find blood donars</h1>
+                    <p>Search for blood donars in your area</p>
+                    </div>  
+                    <div class="form-group">
+                        <label for="bloodgroup">Blood Group</label><br>
+                        <input/>
+                        <select class="squares" id="bloodgroup" name="Blood Group" required>
+                        <!-- Option -->
+                        <option value=""selected enabled></option>
+                        <option value="A+">A+</option> 
+                        <option value="AB+">AB+</option> 
+                        <option value="B+">B+</option> 
+                        <option value="AB-">AB-</option>
+                        </select>
+                    </div>
+                    <!-- state -->
+                    <div class="form-group">
+                        <label for="state">State</label><br>
+                        <input/>
+                        <select id="state" name="state" required>
+                        <!-- Option -->
+                        <option value=""selected disabled></option>
+                        <option value="Tamilnadu">Tamilnadu</option> 
+                        <option value="kerala">Kerala</option> 
+                        <option value="Karnataka">Karnataka</option> 
+                        <option value="Andhra">Andhra</option>
+                        </select>
+                    </div>
+                    <!-- District -->
+                    <div class="form-group">
+                        <label for="District">District</label><br>
+                        <input/>
+                        <select id="District" name="District" required>
+                        <!-- Option -->
+                        <option value=""selected disabled></option>
+                        <option value="chennai">Chennai</option> 
+                        <option value="Coimbatore">Coimbatore</option> 
+                        <option value="Madurai">Madurai</option> 
+                        <option value="Trichy">Trichy</option>
+                        </select>
+                    </div>
+                    <!-- city -->
+                       <div class="form-group">
+                        <label for="city">City</label><br>
+                        <input/>
+                        <select id="City" name="City" required>
+                        <!-- Option -->
+                        <option value=""selected disabled></option>
+                        <option value="chennai">Chennai</option> 
+                        <option value="Coimbatore">Coimbatore</option> 
+                        <option value="Madurai">Madurai</option> 
+                        <option value="Trichy">Trichy</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="search-btn"> 
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        Search </button>
+                </form>
+               </div>
+            </div>
+         </section>
+
+         <!-- Donate -->
+          <section class="Donate " id="Donate-container">
+                <div class="first-logo">
+                    <div class="box-1">
+                        <i class="fa-solid fa-users"></i>
+                        <h3>15,421</h3>
+                        <p>Registered Donors</p>
+                    </div>
+
+                    <div class="box-1">
+                        <i class="fa-solid fa-droplet"></i>
+                        <h3>45,881</h3>
+                        <p>Total Donations</p>
+                    </div>
+
+                    <div class="box-1">
+                        <i class="fa-regular fa-building"></i>
+                        <h3>330</h3>
+                        <p>Blood Banks</p>
+                    </div>
+
+                    <div class="box-1">
+                        <i class="fa-solid fa-heart"></i>
+                        <h3>146,883</h3>
+                        <p>Lives Impacted</p>
+                    </div>
+                </div>
+           
+
+                <!-- content -->
+
+                <div class="Donate-content">
+                    <div>
+                        <h2>Why Donate Blood??</h2>
+                        <p>Blood Donation is one of the most Significant Contributions you can make to save lives..</p>
+                    </div>
+                </div>
+
+                <!-- Second-logo -->
+
+                 <div class="Second-logo">
+                    <div class="box-2">
+                        <i class="fa-solid fa-heart"></i>
+                        <h3>Save Lives</h3>
+                        <p>One Donation can save up to <br>three lives.Your contribution <br>makes a real difference..</p>
+                    </div>
+
+                    <div class="box-2">
+                         <i class="fa-solid fa-users"></i>
+                         <h3>Help Your Community</h3>
+                        <p>Blood is always needed for<br> emergencies,surgeries, and<br> chronic conditions..</p>
+                    </div>
+
+                    <div class="box-2">
+                         <i class="fa-solid fa-droplet"></i>
+                         <h3>Quick & Safe</h3>
+                         <p>The entire process take about<br> an hour,and it's completely safe<br> with trained professionals..</p>
+                    </div>
+                 </div>
+
+                 <!-- Third Content -->
+
+                 <div class="Donate-description">
+
+                    <div class="Description-box">
+                        <h3>Every Drop Count <i class="fa-solid fa-droplet"></i></h3>
+                        <p>Join Thousands of donar who are making different evet day..<br>Registered today and become part of  our-life-saving community</p>
+
+                        <i class="fa-solid fa-circle-arrow-right"></i>
+                        <span>Easy registration process</span><br>
+
+                         <i class="fa-solid fa-circle-arrow-right"></i>
+                        <span>Receive notification for urgent requestes</span><br>
+
+                         <i class="fa-solid fa-circle-arrow-right"></i>
+                        <span>Track your donation history</span><br>
+
+                        <button class="Donate-btn">GET STARTED <i class="fa-solid fa-arrow-right-long"></i></button>
+                    </div>
+
+                    <div>
+                        <img class="img1" src="https://t4.ftcdn.net/jpg/02/11/04/53/360_F_211045328_HnemU2NVFNwDWnQtDi5JHeHVhMV1jTOr.jpg"/>
+                    </div>
+                 </div>
+          </section>
+
+          <!-- Blood-Donate -->
+
+           <section class="Blood-banks" id="Blood-Banks">
+
+            <div class="Blood-title">
+                <h3>Serach  Blood Donars & Banks</h3>
+                <p>Join our network and help save lives in your community</p>
+            </div>
+
+            <!-- form -->
+             <form>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span><b>Serach Filters</b></span>
+                <p>Select Your criteria to find donars and blood banks</p>
+
+                <!-- form staring -->
+
+                <div class="Form-title">
+                         <!-- Blood Group -->
+                    <div>
+                        <label>Blood Group</label><br>
+                    <div>
+                    <input>
+                     <select id="bloodgroup" name="Blood Group" required>
+                        <!-- Option -->
+                        <option value=""selected disabled></option>
+                        <option value="A+">A+</option> 
+                        <option value="AB+">AB+</option> 
+                        <option value="B+">B+</option> 
+                        <option value="AB-">AB-</option>
+                        </select>
+                     </div>
+                    </div>
+
+                         <!-- State -->
+                    <div>
+                        <label>State</label>
+                        <div>
+                        <input>
+                        <select id="state" name="state" required>
+                        <!-- Option -->
+                        <option value=""selected disabled></option>
+                        <option value="Tamilnadu">Tamilnadu</option> 
+                        <option value="kerala">Kerala</option> 
+                        <option value="Karnataka">Karnataka</option> 
+                        <option value="Andhra">Andhra</option>
+                        </select>
+                         </div>
+                    </div>
+
+                    <!-- District -->
+                     <div>
+                         <label>District</label>
+                        <div>
+                        <input>
+                        <select id="District" name="District" required>
+                        <!-- Option -->
+                        <option value=""selected disabled></option>
+                        <option value="chennai">Chennai</option> 
+                        <option value="Coimbatore">Coimbatore</option> 
+                        <option value="Madurai">Madurai</option> 
+                        <option value="Trichy">Trichy</option>
+                        </select>
+                        </div>
+                     </div>
+
+                     <!-- City -->
+                      <div>
+                         <label>City</label>
+                        <div>
+                        <input>
+                         <select id="City" name="City" required>
+                        <!-- Option -->
+                        <option value=""selected disabled></option>
+                        <option value="chennai">Chennai</option> 
+                        <option value="Coimbatore">Coimbatore</option> 
+                        <option value="Madurai">Madurai</option> 
+                        <option value="Trichy">Trichy</option>
+                        </select>
+                        </div>
+                      </div>
+                </div>
+                 
+                <!-- Form-Button -->
+                  <div class="Form-button">
+                    <button type="submit" class="searching-btn"> 
+                    <i class="fa-solid fa-magnifying-glass">
+                        </i>
+                        Search </button>
+
+                        <button type="reset" class="reset-btn">Reset</button>
+                    </div>
+             </form>
+           </section>
+
+           <!-- Background-one -->
+
+            <!-- <a href="#DONARS">DONARS</a>
+             <a href="#BLOOD_BANKERS">BLOOD_BANKERS</a> -->
+
+
+           <section class="Two-words">
+
+            <div class="Two-content">
+                <div class="letter">
+                    <h3 ><a href="#DoNARS">Donars(8)</a></h3>
+                </div>
+
+                <div class="letter">
+                    <h3 ><a href="#BLOOD_BANKS">Blood-Banks(1)</a></h3>
+                </div>
+            </div>
+<div class="container">
+    <div class="cards-overall"id="DoNARS">
+       <!-- cards1-->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>HARI</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> B+</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>Melur, Madurai, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>3</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>15 June 2025</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+
+
+           <!-- cards2 -->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>SRI</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> B+</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>Guindy, Chennai, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>5</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>05 Nov 2025</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+        
+         <!-- cards3-->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>PRIYA</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> A+</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>OMR, Chennai, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>8</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>15 May 2025</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+
+           <!-- cards4-->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>DHIVYA</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> B+</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>Taramani, Chennai, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>10</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>15 Jan 2025</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+
+
+        <!-- cards5-->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>ABI</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> B+</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>ECR, Chennai, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>10</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>15 Feb 2026</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+
+
+           <!-- cards6 -->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>AJITH</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> B+</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>Pethanur, Salem, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>3</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>15 June 2025</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+
+
+
+        <!-- cards7-->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>DAVID</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> AB-</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>Guindy, Chennai, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>5</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>20 March 2025</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+
+
+           <!-- cards8-->
+        <section class="donor-card">
+            <!-- Donor Header -->
+             <div class="donor-header">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+                <div class="donor-info">
+                    <h2>TRISHA</h2> 
+                    <span class="available">Available</span>
+                </div>
+                <div class="blood-group"> AB+</div>
+            </div>
+            
+            <!-- Contact Information -->
+             <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i>
+                    <span>+91 9XXXXXXXXX</span>
+                </p>
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> <span>Chrompet, Chennai, Tamil Nadu</span>
+                    </p>
+            </div>
+            
+            <!-- Divider -->
+             <hr>
+             
+             <!-- Donation Details -->
+              <div class="donation-details">
+                <div class="detail-row">
+                    <span>Total Donations:</span>
+                    <span>10</span>
+                </div> 
+                <div class="detail-row">
+                    <span>Last Donation:</span>
+                    <span>11 Nov 2025</span>
+                </div>
+            </div>
+            
+            <!-- Contact Button -->
+             <button class="contact-button">
+                <i class="fa-solid fa-phone"></i> Contact Donor </button>
+        </section>
+    </div>    
+
+    <!-- Blood-Bankers -->
+     <div class="Banks-overall">
+
+        <div class="blood-bank-card"id="BLOOD_BANKS">
+            <!-- Left Section -->
+             <div class="bank-left">
+                <div class="bank-header">
+                    <div class="bank-icon">
+                        <i class="fa-regular fa-hospital"></i>
+                    </div>
+                    
+                    <div class="bank-title">
+                        <h2>City Blood Bank</h2>
+                        <p>202 Health Street, T Nagar, T Nagar, Chennai, Tamil Nadu</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Details -->
+                 <div class="bank-contact">
+                    <p>
+                        <i class="fa-solid fa-phone"></i> <span>044-5XXXXXXX</span>
+                    </p>
+                    <p>
+                        <i class="fa-solid fa-envelope"></i> <span>citybloodbank@mail.com</span>
+                    </p>
+                </div> 
+
+                <!-- Contact Button -->
+                 <button class="contact-btn"><i class="fa-solid fa-phone"></i> Contact Blood Bank
+                </button> 
+            </div>
+
+            <!-- Right Section -->
+             <div class="bank-right">
+                <h3>Available Blood Groups:</h3>
+                <div class="blood-groups">
+                    <span>A+</span>
+                    <span>B+</span>
+                    <span>O+</span>
+                    <span>AB+</span>
+                    <span>B-</span>
+                    <span>O-</span>
+                </div>
+            </div>
+        </div>
+        <!-- Banks-overall close -->
+     </div>
+      <!-- container close --> 
+    </div>
+     </section> 
+     
+  <section class="About-section" id="ABOUT">
+
+    <div class="About-heading">
+        <h3>About Red-Life</h3>
+
+        <p>
+            Together we save lives - connecting blood donors
+            with those in<br> need across the nation.
+        </p>
+    </div>
+
+    <!-- twosided-box -->
+
+    <article class="Twoside-box">
+        <div class="Two-side">
+             <div class="boxx">
+            <i class="fa-solid fa-crosshairs"></i> <span>Our Mission</span>
+
+            <p>Our mission is to create a reliable and <br>acessible blood donar network that connects<br> voluntary donars with those in need.We strive <br>to ensure that no patient suffers due to blood <br>shortage by building a strong community of <br>compassionate donars who are ready to save <br>lives at any moment</p>
+             </div>
+
+             <div class="boxx">
+                <i class="fa-solid fa-eye"></i>  <span>Our vission</span>
+
+                <p>We envision a world where bloos is readily <br>available  to eveyone who needs it.Through <br>technology and community  engagement,we <br>aim to blood eliminate  blood shortage and create a <br>sustainable ecosystem where donating blood <br>becomes a regular part of a healthy lifestyle for<br> millions of people</p>
+             </div>
+        </div>
+     </article>
+        <!-- blood image -->
+
+       <div class="Blood-Boxx">
+            <div class="Blood-Words">
+
+           <div class="square first">
+                <img src="./Blood-drops.png"/>
+                <h1>Donate-Blood</h1>
+           </div>
+           <!-- back side -->
+            <div class="square second">
+                <p>One Donation can save up to three lives.Your contribution makes a real difference..</p>
+            </div>
+        </div>
+       </div>
+
+             <div class="ourcore">
+                  <h3>Our Core Values</h3>
+
+                  <p>
+                    Blood Donation is one of the most significant contributions<br>you can make  to save lives
+                  </p>
+            </div>
+
+            <article class="Three-box">
+                <div class="Threebox-content">
+                    <div class="boxes">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                        <h3>Compassion</h3>
+                        <p>We believe in the power of <br>empathy and care for others,<br>making every donation count.</p>
+                    </div>
+
+                    <!-- second -->
+                     <div class="boxes">
+                        <i class="fa-solid fa-users"></i>
+                        <h3>Community</h3>
+                        <p>Building a strong network of<br> donars and volunteers united in <br> the cause of saving lives.</p>
+                     </div>
+
+                     <!-- third -->
+                      <div class="boxes">
+                        <i class="fa-brands fa-galactic-senate"></i>
+                        <h3>Excellence</h3>
+                        <p>Committed to maintaining the <br>highest standards in blood<br> donation and distribution.</p>
+                      </div>
+                </div>
+            </article>
+
+            <article class="Below">
+                <div class="Below-content">
+                    <div class="Below-des">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <h3>Your Blood Can Save Lives</h3>
+                    <p>Join Thousands of heroes who are making a difference.Every Donation Counts.</p>
+                    <p>Register today and be a part pf our life-saving community.</p>
+
+                    <button id="Login"><b>LOGIN</b></button>
+                    </div>
+                </div>
+            </article>
+
+            <footer>
+             <div class="footer-des">  
+                <div class="footer-content">
+
+                    <div class="first-box">
+                        <i class="fa-solid fa-hand-holding-droplet"></i> <span><b>Red-Life</b></span>
+                        <p>Connecting blood donors with<br>those in urgent  need.</p>
+                        <p>Every-drop counts-your<br>donation can be someone's <br>second chance at life</p>
+                    </div>
+
+                    <div>
+                        <h3>QUICK-LINKS</h3>
+                        <P>Search Blood</P>
+                        <p>Search Blood Center</p>
+                        <p>Blood Donation Camp</p>
+                        <p>Donar Login</p>
+                    </div>
+
+                    <div>
+                        <h3>FOR-DONORS</h3>
+                        <p>Why Donate blood</p>
+                        <p>Eligibility Criteria</p>
+                        <p>Donation Process</p>
+                        <p>FAQs</p>
+                    </div>
+
+                    <div>
+                        <h3>POLICIES</h3>
+                        <p>Terms&Conditions</p>
+                        <p>Privacy Policy</p>
+                        <p>Accessibility Statement</p>
+                    </div>
+
+                    <div>
+                        <h3>CONTACT US</h3>
+                        <p><i class="fa-solid fa-location-dot"></i>
+                        <span>Redlife-Trust,Chennai Tamilnadu</span><br><br></p>
+
+                       <p> <i class="fa-solid fa-phone-volume"></i>
+                        <span>+91 888XXXXXXX</span><br><br></p>
+                        
+                        <p>  <i class="fa-solid fa-envelope"></i>
+                        <span>support@redlife.org</span></p>
+                    </div>
+                </div>
+            <div class="copyright">
+                <h2>Designed @HARIBASKARAN N</h2>
+            </div> 
+             </div>  
+              
+            </footer>
+</section>
+ </div>
+</body>
+</html>

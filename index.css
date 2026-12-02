@@ -1,0 +1,2000 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    overflow-x: hidden;
+    
+}
+a{
+    text-decoration: none;
+     color:red;
+}
+.overall{
+    /* min-height: 100vh; */
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}
+header{
+    position: sticky;
+    background-color: lightgoldenrodyellow;
+    top: 0;
+    z-index:999;
+}
+/* navbar */
+.navbar {
+    height: 60px;
+    padding:20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+.nav-links{
+    flex-shrink: 0;
+    overflow: hidden;
+    will-change: tranform;
+    animation: navlinks 1s linear;
+    position: relative;
+    top:0px;
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+}
+@keyframes navlinks{
+     from{
+      transform: translateY(-50%);
+      /* opacity: 0; */
+    } to{
+        transform: translateY(20%);
+    }
+}
+.first {
+    font-size: 30px;
+    font-weight:bold;
+}
+                    
+.nav-links a {
+    color:black;
+    font-size:20px;
+    transition: 0.3s;
+     font-weight:bold;
+}
+/* animation */
+/* Header Animation */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: lightgoldenrodyellow;
+    animation: headerSlide 0.8s ease forwards;
+}
+
+@keyframes headerSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Logo Animation */
+.First {
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    color: red;
+    animation: logoSlide 1s ease forwards;
+}
+
+@keyframes logoSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    position: relative;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+    animation: navSlide 0.8s ease backwards;
+}
+
+/* One-by-one animation */
+.nav-links a:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.nav-links a:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.nav-links a:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.nav-links a:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+.nav-links a:nth-child(5) {
+    animation-delay: 1s;
+}
+
+@keyframes navSlide {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Hover  Animation */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: red;
+    left: 0;
+    bottom: -7px;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: red;
+    transform: translateY(-3px);
+}
+/* Home */
+.Home {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background-image: url(./world-blood-donor-day-blood-donation-concept-background-blood-bag-illustration-free-vector.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    opacity:1;
+}
+.Home-content {
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    margin-top: 100px;
+}
+.subtitle {
+    color:red;
+    font-size: 25px;
+    font-weight:bold;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 2px black;
+}
+.Home h2  {
+    color:red;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px black;
+}
+.description {
+    max-width: 550px;
+    color:black;
+    margin-bottom: 30px;
+}
+.Home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.btn {
+    color:white;
+    background-color: red;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid black;
+    border: none;
+    animation: button 1s ease forwards;
+    clip-path: polygon(10% 0, 91% 0, 100% 20%, 100% 80%, 90% 100%, 10% 100%, 0% 80%, 0% 20%);
+    /* clip-path: polygon(25% 0%, 95% 0, 71% 100%, 0% 100%); */ 
+    transition: all 0.3s ease;
+    transform:scale(1) 
+}
+@keyframes button {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.btn:hover {
+    background-color: whitesmoke;
+    border: none;
+    /* border: 1px solid black; */
+    color:black;
+    transform: scale(1.1);
+}
+
+/* Sidebox */
+.sidebox{
+  /* display: flex; */
+  /* background-color: red; */
+  border: 2px solid black;
+  border-radius: 10px;
+  margin-left: 100px;
+  margin-bottom: 100px;
+  /* padding: 10px; */
+  
+}
+input{
+    /* width: 150px; */
+    padding: 5px;
+}
+select{
+    padding:3px;
+    width: 80px;
+    /* height: 30px; */
+}
+.squares{
+    padding: 3px;
+    height: 25px;
+    width: 80px;
+}
+#bloodgroup option {
+    height: 40px;
+    width: 250px;
+    padding: 10px;
+    font-size: 16px;
+}
+.sidebox{
+    flex-shrink: 0;
+    overflow: hidden;
+    will-change: tranform;
+    animation: sidebox 1s linear;
+}
+@keyframes sidebox{
+     from{
+      transform: translateY(-50%);
+      opacity: 0;
+    } to{
+        transform: translateY(0%);
+    }
+}
+.sidebox-content{
+    color: white;
+    background-color: red;
+    padding: 10px;
+    border-radius: 5px 5px 0px 0px;
+}
+form{
+    background-color:whitesmoke;
+}
+.form-group {
+    width: 280px;
+    height: 20px;
+    border-radius: 20px;
+    margin-top: 50px;
+    margin-left: 10px;
+}
+.search-btn{
+   height: 35px;
+   width: 130px;
+   color: white;
+   background-color: red;
+   border-radius: 5px;
+   border: none;
+    margin-top: 35px;
+    margin-bottom: 10px;
+   margin-left: 80px;
+}
+
+/* DONATE */
+.Donate{
+    min-height: 50vh;
+    padding-top: 100px;
+    background-color:whitesmoke;
+    
+}
+
+.first-logo{
+    display: flex;
+    justify-content: space-evenly;
+     flex-shrink: 0;
+    /* overflow: hidden; */
+    will-change: tranform;
+    animation: first-logo 2s linear;
+    position: relative; 
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+}
+
+@keyframes first-logo{
+     from{
+      transform: translateX(-100vh);
+      opacity: 0;
+      /* left: -100%; */
+    } to{
+        transform: translateX(10);
+        /* left: 0%; */
+    }
+}
+.box-1{
+    border: 3px solid brown;
+      /* clip-path: polygon(10% 0, 91% 0, 100% 20%, 100% 80%, 90% 100%, 10% 100%, 0% 80%, 0% 20%); */
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 20px;
+    padding: 30px;
+   
+}
+.box-1 i{
+    color: orangered;
+    font-size: 30px;
+}
+.Donate-content {
+ text-align: center;
+ margin-top: 70px;
+}
+.Donate-content h2{
+    color: red;
+}
+.Second-logo{
+    display: flex;
+    justify-content: space-evenly;
+     will-change: tranform;
+    animation: second-logo 2s linear;
+    position: relative; 
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+}
+@keyframes second-logo{
+     from{
+      transform: translateX(-100vh);
+      opacity: 0;
+      right: -100%;
+    } to{
+        transform: translateX(10);
+        right: 0%;
+    }
+}
+.box-2{
+    border: 3px solid brown;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    
+}
+.box-2 i{
+    color: orangered;
+    font-size: 30px;
+}
+.Donate-description{
+    display: flex;
+    justify-content: space-around;
+}
+.Description-box{
+    margin-top: 70px;
+    line-height: 50px;
+}
+.Description-box h3{
+    color: red;
+}
+.Donate-btn{
+    background-color: orangered;
+    color: white;
+    border-radius:5px;
+    height: 30px;
+    width: 150px;
+    border: none;
+}
+.img1{
+    height: 300px;
+    width: 500px;
+    border-radius: 10px;
+    margin-top: 70px;
+    clip-path: polygon(0% 15%, 15% 15%, 15% 0%, 85% 0%, 85% 15%, 100% 15%, 100% 85%, 85% 85%, 85% 100%, 15% 100%, 15% 85%, 0% 85%);
+    
+}
+
+/* Blood-banks */
+.Blood-banks{
+    min-height: 30vh;
+    background-color: lightgrey;
+    padding:100px; 
+    /* clip-path: polygon(0 18%, 100% 0, 100% 100%, 0% 100%); */
+}
+
+.Blood-title{
+    line-height:30px;
+    animation-name:Blood-title;
+   animation-duration: 2s;
+    animation-timing-function:linear;
+    animation-fill-mode: both;
+    transition: all 2s ease;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+@keyframes 
+Blood-title {
+        0% {
+        opacity: 0;
+        transform: translateX(150px);
+    }100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.Blood-title h3{
+    color: red;
+}
+
+/* Form */
+.Blood-banks form{
+    /* display: flex; */
+    height: 180px;
+    width: 1220px;
+    border: 1px solid black;
+    border-radius: 10px;
+    line-height: 25px;
+    margin-top: 10px;
+    padding: 10px;
+    /* flex-direction: column; */
+    animation-name:form;
+   animation-duration: 2s;
+    animation-timing-function:linear;
+    animation-fill-mode: both;
+    transition: all 2s ease;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+@keyframes form {
+        0% {
+        opacity: 0;
+        transform: translateX(-150px);
+    }100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.Form-title{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.Form-button{
+    margin-left: 25px;
+    margin-top: 10px;
+}
+.searching-btn{
+    height: 30px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+.reset-btn{
+    margin-left: 10px;
+    height: 30px;
+    width: 100px;
+    border-radius: 10px;
+    border: 2px solid red;
+    background-color: white;
+    color: red;
+    font-weight: bold;
+}
+.Two-words{
+    min-height: 100vh;
+   min-width: 600px;
+   background-color: white;
+   /* display: flex; */
+}
+.Two-words a{
+    text-decoration: none;
+    color: black;
+}
+.Two-content{
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.letter{
+    /* height: 50px; */
+    padding: 10px;
+    border-radius: 10px;
+    /* width: 130px; */
+    background-color: rgb(250, 104, 104);
+    text-align: center;
+}
+.cards-overall{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+    /* transform: scale(1);
+    transition: 0.5s; */
+}
+.cards-overall:hover{
+    /* transform: scale(0.9);
+    box-shadow: 10px 10px 50px 50px solid black; */
+}
+.container{
+     position: relative;
+}
+/* Cards */
+.donor-card {
+    width: 100%;
+    max-width: 320px;
+    /* overflow: hidden; */
+    will-change: tranform;
+    animation: donar-card 1s linear;
+    position: relative;
+    top:0px;
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+}
+
+/* Animation */
+@keyframes donar-card {
+    from {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Delay one by one */
+.donor-card:nth-child(1) { 
+    animation-delay: 0.1s; 
+}
+.donor-card:nth-child(2) {
+     animation-delay: 0.3s; 
+}
+.donor-card:nth-child(3) {
+    animation-delay: 0.5s; 
+}
+.donor-card:nth-child(4) {
+     animation-delay: 0.7s; 
+}
+.donor-card:nth-child(5) { 
+    animation-delay: 0.9s; 
+}
+.donor-card:nth-child(6) {
+     animation-delay: 1.1s; 
+}
+.donor-card:nth-child(7) {
+     animation-delay: 1.3s; 
+}
+.donor-card:nth-child(8) {
+     animation-delay: 1.5s; 
+}
+
+/* Hover */
+.donor-card:hover {
+    box-shadow: 0px 10px 25px red;
+}
+
+/* Main Card */
+.donor-card{
+    margin-top: 30px;
+    margin-left:5px;
+    height: 350px;
+     width:320px;
+     padding: 25px;
+     background-color:white;
+     border: 1px solid lightcoral;
+     border-radius: 24px;
+     box-shadow: 0 4px 4px black;
+} 
+/* Header */
+.donor-header{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+/* Profile Icon */
+.profile-icon{
+     font-size: 70px;
+     color: black;
+     line-height: 1;
+}
+/* Donor Name */
+
+.donor-info h2{
+     font-size: 20px;
+     /* font-weight: 400; */
+     margin-bottom: 5px;
+     font-weight: bold;
+}
+/* Availability Badge */
+.available{
+     display: inline-block;
+     padding: 4px 13px;
+     background-color:lightgreen;
+     color:white;
+     font-size: 13px;
+     font-weight: bold;
+     border-radius: 20px;
+}
+ /* Blood Group */
+ .blood-group{ 
+    width: 70px;
+    height: 46px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    color:white;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 11px;
+}
+/* Contact Information */
+.contact-info{
+     margin-top: 23px;
+}
+.contact-info p{
+     display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: black;
+   
+} 
+.contact-info i{
+     width: 16px;
+     color:black;
+     text-align: center;
+}
+/* Divider */
+hr {
+     border: none;
+     border-top: 5px solid lightpink;
+     margin: 21px ;
+}
+/* Donation Details */
+.donation-details{
+     margin-bottom: 21px;
+}
+.detail-row{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 9px;
+     font-size: 14px;
+     color:black;
+}
+/* Contact Button */
+.contact-button{
+     width: 100%;
+     height: 44px;
+     border: none;
+     border-radius: 10px;
+     background-color: red;
+     color: white;
+     font-size: 16px;
+     font-weight: bold;
+}
+.contact-button i{
+    margin-right: 7px;
+   
+}
+
+/* Main Card */
+.blood-bank-card{
+    width: 100%;
+    width: 1200px;
+    height: 250px;
+    padding: 30px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    background-color:white;
+    border: 3px solid lightcoral;
+    border-radius: 25px;
+    margin-top: 50px;
+    margin-left: 150px;
+    margin-bottom: 50px;
+} 
+/* .blood-bank-card:hover{
+    display: block;
+    
+} */
+/* .Banks-overall{
+    position: absolute;
+    top: 0px;
+    display: none;
+} */
+ .blood-bank-card{
+    flex-shrink: 0;
+    overflow: hidden;
+    will-change: tranform;
+    animation: blood-bank-card 2s linear;
+    position: relative;
+    top:0px;
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+ }
+ @keyframes blood-bank-card{
+     0%{
+      transform: translateY(-100vh);
+      opacity: 0;
+    } 50%{
+        transform: translateY(-50%);
+        opacity: 0;
+    }75%{
+        transform: translateY(-20%);
+        opacity: 0.5;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+ .bank-header{
+     display: flex;
+     align-items: center;
+     gap: 35px;
+}
+.bank-icon{
+     font-size: 30px;
+      color: orangered; 
+      width: 92px;
+      display: flex; 
+      justify-content: center;
+     align-items: center;
+} 
+.Bank Title .bank-title h2{
+     font-size: 28px;
+     font-weight: 400;
+     margin-bottom: 6px;
+     color: black; }
+.bank-title p{
+     font-size: 20px;
+     color:black;
+} 
+.ContactInformation.bank-contact{
+     margin-top: 35px;
+     margin-bottom: 44px;
+    margin-left: 0;
+} 
+.bank-contact p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    font-size: 18px;
+    color: black; }
+.bank-contact i{
+     width: 16px;
+     color:black;
+     text-align: center; }
+.Contact Button .contact-btn{
+     padding: 20px 18px;
+     border: none;
+     border-radius: 12px;
+     background-color: red;
+     color: white;
+     font-size: 18px;
+     font-weight: bold;
+}
+.contact-btn i{
+     margin-right: 8px;
+     color: white;
+  
+}
+.contact-btn{
+    background-color: red;
+    height: 30px;
+    width: 250px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+/* Right Section */
+.bank-right{
+     min-width: 540px;
+     text-align: center;
+}
+.bank-right h3{
+     font-size: 20px;
+     font-weight: bold;
+     margin-bottom: 20px;
+     color:black;
+}
+/* Blood Groups */
+.blood-groups{
+     display: flex;
+     justify-content: center;
+     gap: 17px; flex-wrap: wrap;
+} 
+.blood-groups span{
+     width: 76px;
+     height: 51px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     border: 1px solid red;
+     border-radius: 12px;
+     color:red;
+     background-color: white;
+     font-size: 30px;
+     font-weight:bold;
+     transition: all 0.3s ease;
+     transform: scale(1);
+} 
+.blood-groups span:hover{
+     background-color: red;
+     color:white;
+     transform: scale(1.1);
+}
+
+    /* About section */
+.About-section{
+    min-height: 50vh;
+    background-color: antiquewhite;
+   
+}
+.About-heading{
+    padding-top: 100px;
+    text-align: center;
+}
+.About-heading h3{
+    color: red;
+}
+.About-heading p{
+    margin-top: 20px;
+}
+/* side */
+.Two-side-box{
+    margin-top: 30px;
+}
+.Two-side{
+    display: flex;
+    gap: 30px;
+    justify-content: space-around; 
+    will-change: tranform;
+    animation: second-logo 2s linear;
+    position: relative; 
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+}
+@keyframes second-logo{
+     from{
+      transform: translateX(-100vh);
+      opacity: 0;
+      right: -100%;
+    } to{
+        transform: translateX(10);
+        right: 0%;
+    }
+}
+
+.boxx{
+    margin-top: 50px;
+    border: 3px solid red;
+    border-radius: 30px;
+    /* clip-path: polygon(20% 0%, 80% 0%, 100% 20%, 100% 80%, 80% 100%, 20% 100%, 0% 80%, 0% 20%); */
+    height: 200px;
+    width: 500px;
+    padding: 20px;
+}
+.boxx i{
+    color: orangered;
+    font-size: 25px;
+}
+.boxx span{
+    color: orangered;
+    font-size: 25px;
+}
+.boxx p{
+    margin-top: 10px;
+     text-align: center;
+}
+.imagee img{
+    height: 500px;
+    width: 900px;
+}
+/* 
+blood-boxx */
+.Blood-boxx{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 150vh;
+}
+.Blood-Words {
+    height: 350px;
+    width: 350px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: all 1s;
+    transform: perspective(500px);
+    margin:auto;
+    margin-top: 50px;
+    
+}
+
+/* Hover Animation */
+.Blood-Words:hover {
+    transform: perspective(500px) rotateY(180deg);
+}
+
+/* Common Square */
+.square {
+    height: 350px;
+    width: 350px;
+    background-color:lightyellow;
+    border-radius: 10px;
+    padding: 50px;
+    text-align: center;
+    position: absolute;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    box-sizing: border-box;
+}
+
+/* Front Side */
+.first {
+    /* background-image: linear-gradient(darkblue, violet); */
+}
+
+/* Back Side */
+.second {
+    /* background-image: linear-gradient(to top right, red, violet, orange); */
+    background-color: lightyellow;
+    transform: rotateY(180deg);
+}
+
+/* Image */
+.square img {
+    height: 200px;
+    width: 250px;
+    /* font-size: 50px; */
+    color: red;
+    transform: translateZ(50px);
+}
+
+/* Heading */
+.square h1 {
+    transform: translateZ(50px);
+    font-size: 35px;
+    /* font-family: monospace; */
+    color: red;
+    text-shadow: 2px 2px orange;
+}
+
+/* Paragraph */
+.square p {
+    padding: 20px;
+    font-size: 25px;
+    color: red;
+    text-shadow: 1px 1px black;
+    transform: translateZ(50px);
+}
+.ourcore h3{
+     padding-top: 50px;
+    text-align: center;
+}
+.ourcore h3{
+    color: red;
+}
+.ourcore p{
+    margin-top: 20px;
+   text-align: center;
+}
+.Threebox-content{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    flex-shrink: 0;
+    /* overflow: hidden; */
+    will-change: tranform;
+    animation: Threebox-content 2s linear;
+    position: relative; 
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+}
+
+@keyframes Threebox-content{
+     from{
+      transform: translateX(-100vh);
+      opacity: 0;
+      left: -100%;
+    } to{
+        transform: translateX(10);
+        left: 0%;
+    }
+}
+
+.boxes{
+     margin-top: 50px;
+    border: 3px solid red;
+    clip-path: polygon(20% 0%, 80% 0%, 97% 100%, 6% 100%);
+    height: 180px;
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.boxes i{
+     color: orangered;
+    font-size: 30px;  
+}
+.boxes h3{
+    margin-top: 10px;
+    font-size: 25px;
+}
+.boxes p{
+    margin-top: 10px;
+}
+
+.Below{
+    min-height: 50vh;
+    background-color: red;
+    margin-top: 100px;
+    clip-path: polygon(0 1%, 100% 24%, 100% 100%, 0% 100%);
+}
+.Below-content{
+    text-align: center;
+    color: white;
+    
+}
+.Below-des i{
+     margin-top: 100px;
+     font-size: 50px;
+     /* border-radius: 50%;
+     border: 10px solid white;
+     padding: 10px; */
+}
+.Below-des h3{
+    margin-top: 30px;
+}
+.Below-des p{
+    margin-top: 20px;
+}
+.Below-des button{
+    margin-top: 20px;
+    height: 40px;
+    width: 150px;
+    background-color: white;
+    color: red;
+    border: none;
+    border-radius: 10px;
+}
+.Below-content i{
+     animation-name: icon;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    transition: all 2s;
+}
+@keyframes icon{
+    from{
+        transform: scale(1);
+    }to{
+        transform: scale(1.1);
+    }
+}
+.First i{
+    animation-name: iii;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    transition: all 2s;
+}
+@keyframes iii{
+    from{
+        transform: scale(1);
+    }to{
+        transform: scale(1.2);
+    }
+}
+/* .Threebox-content{
+    animation-name: side;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    transition: all 5s;
+}
+@keyframes side{
+    from{
+        transform: scale(1);
+    }to{
+        transform: scale(1.1);
+    }
+} */
+.footer-des{
+    background-color:black;
+    min-height:50vh;
+    padding: 50px;
+}
+.footer-content{
+   color: white;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    flex-shrink: 0;
+    overflow: hidden;
+    will-change: tranform;
+    animation: footer-content 1s linear;
+    position: relative;
+    top:0px;
+    animation-timeline:view();
+    animation-range: entry 0% cover 35%;
+ }
+ @keyframes footer-content{
+     0%{
+      transform: translateY(-100vh);
+      opacity: 0;
+    } 50%{
+        transform: translateY(-50%);
+        opacity: 0;
+    }75%{
+        transform: translateY(-20%);
+        opacity: 0.5;
+    }100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+    
+
+.footer-content p{
+    margin-top: 20px;
+}
+.copyright{
+    text-align: center;
+}
+.footer-content h3{
+    color:white;
+}
+.footer-content i{
+    color: orangered;
+    font-size: 25px;
+}
+.first-box span{
+    color: red;
+    font-size: 25px;
+}
+.copyright h2{
+    color: white;
+    margin-top: 20px;
+}
+/* Responsive Design */
+/* Mobile */
+
+@media screen and (min-width: 300px) and (max-width: 599px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .overall {
+        width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Navbar */
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .first, .First {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    /* Home */
+    .Home {
+        min-height: auto;
+        padding: 30px 15px;
+        flex-direction: column;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .Home-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .Home h2 {
+        font-size: 24px;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .Home-buttons {
+        gap: 12px;
+    }
+
+    /* Sidebox */
+    .sidebox {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .form-group {
+        width: 100%;
+        height: auto;
+        margin: 15px 0;
+        padding: 0 10px;
+    }
+
+    .form-group input,
+    .form-group select {
+        width: 100%;
+    }
+
+    .search-btn {
+        display: block;
+        margin: 20px auto 10px;
+    }
+
+    /* Donate */
+    .Donate {
+        padding: 40px 15px;
+    }
+
+    .first-logo,
+    .Second-logo {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .box-1,
+    .box-2 {
+        width: 100%;
+        max-width: 300px;
+        padding: 20px;
+    }
+
+    .Donate-content {
+        margin-top: 35px;
+    }
+
+    .Donate-description {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .Description-box {
+        width: 100%;
+        margin-top: 20px;
+        line-height: 2;
+    }
+
+    .Description-box br {
+        display: none;
+    }
+
+    .img1 {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    /* Blood Banks */
+    .Blood-banks {
+        padding: 40px 15px;
+    }
+
+    .Blood-banks form {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .Form-title {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .Form-title input,
+    .Form-title select {
+        width: 100%;
+    }
+
+    .Form-button {
+        margin: 15px 0;
+    }
+
+    /* Donor Cards */
+    .Two-words {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .Two-content {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .cards-overall {
+        grid-template-columns: auto;
+        justify-items: center;
+        gap: 20px;
+    }
+
+    .donor-card {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        min-height: 320px;
+        margin: 10px 0;
+    }
+
+    /* Blood Bank Cards */
+    .blood-bank-card {
+        width: 100%;
+        height: auto;
+        margin: 20px 0;
+        padding: 15px;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .bank-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .bank-right {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .bank-title p {
+        font-size: 15px;
+    }
+
+    .bank-contact p {
+        font-size: 14px;
+        justify-content: center;
+    }
+
+    .contact-btn {
+        max-width: 100%;
+    }
+
+    .blood-groups {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .blood-groups span {
+        width: 55px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    /* About */
+    .About-heading {
+        padding: 40px 15px 20px;
+    }
+
+    .Two-side {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+        gap: 20px;
+    }
+
+    .boxx {
+        width: 100%;
+        height: auto;
+        min-height: 180px;
+        margin-top: 15px;
+    }
+
+    .boxx p br {
+        display: none;
+    }
+
+    .imagee img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Blood Words */
+    .Blood-boxx {
+        min-height: auto;
+        padding: 30px 10px;
+    }
+
+    .Blood-Words {
+        width: 280px;
+        height: 280px;
+    }
+
+    .square {
+        width: 280px;
+        height: 280px;
+        padding: 25px;
+    }
+
+    .square img {
+        width: 200px;
+        height: 150px;
+    }
+
+    .square h1 {
+        font-size: 25px;
+    }
+
+    .square p {
+        font-size: 17px;
+        padding: 10px;
+    }
+
+    /* Three Boxes */
+    .Threebox-content {
+        display: grid;
+        grid-template-columns: auto;
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .boxes {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        min-height: 180px;
+        margin: 10px auto;
+    }
+
+    /* Below */
+    .Below {
+        min-height: auto;
+        padding: 70px 15px 40px;
+        margin-top: 40px;
+        clip-path: none;
+    }
+
+    .Below-des i {
+        margin-top: 20px;
+        font-size: 35px;
+    }
+
+    /* Footer */
+    .footer-des {
+        padding: 30px 15px;
+    }
+
+    .footer-content {
+        grid-template-columns: auto;
+        gap: 25px;
+        padding: 15px;
+    }
+}
+
+/* TABLET */
+@media screen and (min-width: 600px) and (max-width: 899px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Navbar */
+    .navbar {
+        height: auto;
+        padding: 18px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .first, .First {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    /* Home */
+    .Home {
+        padding: 40px 25px;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .Home-content {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .subtitle {
+        font-size: 22px;
+    }
+
+    .Home h2 {
+        font-size: 30px;
+    }
+
+    .sidebox {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .form-group {
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .form-group input,
+    .form-group select {
+        width: 100%;
+    }
+
+    /* Donate */
+    .Donate {
+        padding: 50px 25px;
+    }
+
+    .first-logo,
+    .Second-logo {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .box-1,
+    .box-2 {
+        width: 45%;
+        padding: 20px;
+    }
+
+    .Donate-description {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .Description-box {
+        width: 45%;
+    }
+
+    .Description-box br {
+        display: none;
+    }
+
+    .img1 {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    /* Blood Banks */
+    .Blood-banks {
+        padding: 50px 25px;
+    }
+
+    .Blood-banks form {
+        width: 100%;
+        height: auto;
+    }
+
+    .Form-title {
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 15px;
+    }
+
+    .Form-title input,
+    .Form-title select {
+        width: 100%;
+    }
+
+    /* Donor Cards */
+    .Two-words {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .Two-content {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cards-overall {
+        grid-template-columns:auto auto;
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .donor-card {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        min-height: 320px;
+        margin: 10px 0;
+    }
+
+    .donor-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Blood Bank Cards */
+    .blood-bank-card {
+        width: 100%;
+        height: auto;
+        margin: 25px 0;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .bank-right {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .blood-groups {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* About */
+    .About-heading {
+        padding: 60px 20px 20px;
+    }
+
+    .Two-side {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .boxx {
+        width: 45%;
+        height: auto;
+        min-height: 200px;
+    }
+
+    .imagee img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Blood Words */
+    .Blood-boxx {
+        min-height: 450px;
+    }
+
+    /* Three Boxes */
+    .Threebox-content {
+        display: grid;
+        grid-template-columns:auto auto;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .boxes {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        min-height: 180px;
+        margin: 10px auto;
+    }
+
+    /* Below */
+    .Below {
+        min-height: auto;
+        padding: 70px 20px 40px;
+        clip-path: none;
+    }
+
+    /* Footer */
+    .footer-des {
+        padding: 35px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: auto auto;
+        gap: 25px;
+    }
+}
+
+/* LAPTOP */
+@media screen and (min-width: 900px) and (max-width: 1400px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Navbar */
+    .navbar {
+        height: auto;
+        padding: 18px 25px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 17px;
+    }
+
+    /* Home */
+    .Home {
+        padding: 35px 30px;
+        background-attachment: scroll;
+    }
+
+    .Home-content {
+        justify-content: space-around;
+        align-items: center;
+        gap: 35px;
+        margin-top: 50px;
+    }
+
+    .sidebox {
+        width: 380px;
+        margin: 0;
+    }
+
+    .form-group {
+        width: auto;
+        margin: 25px 12px;
+    }
+
+    .form-group input,
+    .form-group select {
+        width: 100%;
+    }
+
+    /* Donate */
+    .Donate {
+        padding: 70px 25px;
+    }
+
+    .first-logo,
+    .Second-logo {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .Donate-description {
+        justify-content: space-around;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .Description-box {
+        width: 48%;
+    }
+
+    .img1 {
+        width: 100%;
+        max-width: 500px;
+        height: 300px;
+    }
+
+    /* Blood Banks */
+    .Blood-banks {
+        padding: 70px 35px;
+    }
+
+    .Blood-banks form {
+        width: 100%;
+        height: auto;
+    }
+
+    .Form-title {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 15px;
+    }
+
+    .Form-title input,
+    .Form-title select {
+        width: 100%;
+    }
+
+    /* Donor Cards */
+    .Two-words {
+        width: 100%;
+        min-width: 0;
+        padding: 15px 25px;
+    }
+
+    .cards-overall {
+        grid-template-columns: auto auto auto;
+        gap: 18px;
+        justify-items: center;
+    }
+
+    .donor-card {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        min-height: 350px;
+        margin: 15px 0;
+    }
+
+    /* Blood Bank Cards */
+    .blood-bank-card {
+        width: 100%;
+        height: auto;
+        margin: 35px 0;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .bank-right {
+        flex: 1;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .blood-groups {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* About */
+    .About-heading {
+        padding: 75px 25px 20px;
+    }
+
+    .Two-side {
+        justify-content: center;
+        gap: 20px;
+        padding: 0 25px;
+    }
+
+    .boxx {
+        width: 50%;
+        height: auto;
+        min-height: 220px;
+    }
+
+    .boxx p br {
+        display: none;
+    }
+
+    .imagee img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Blood Words */
+    .Blood-boxx {
+        min-height: 500px;
+    }
+
+    /* Three Boxes */
+    .Threebox-content {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 15px;
+        justify-items: center;
+        padding: 0 25px;
+    }
+
+    .boxes {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Below */
+    .Below {
+        min-height: auto;
+        padding: 80px 30px 50px;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns:auto auto auto;
+        gap: 25px;
+    }
+}
